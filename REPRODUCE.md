@@ -73,3 +73,6 @@ Every word of law in this repository comes from the official sources above.
 
 The commit messages are written by `build.py` from the source data.
 
+## Layout change (2026-11-15)
+
+The first build's 6 act folders moved from the top of the repository into zakon/<year>/sn<issue>-<act number>/ (the layout the later builds already use; year and issue of the gazette, the act's number in it), by one commit that changes no law text. `registry/data/paths.json` maps every act id to its folder. `tools/on.py` and `tools/check_repo.py` were updated in that commit to read it and to look in both the old and the new folder, so the builder hashes above are those of the tools as they built the history, before the update.
