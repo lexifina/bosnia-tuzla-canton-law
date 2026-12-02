@@ -1,0 +1,17 @@
+{
+ "corpus": "ba/federation/tuzla-canton/acts",
+ "path": "bosnia-and-herzegovina/federation/tuzla-canton/acts",
+ "acts": 73,
+ "future_branch": "buducnost",
+ "publisher": "Skupština Tuzlanskog kantona (skupstinatk.gov.ba)",
+ "name": "Tuzla Canton",
+ "code": "BA-03",
+ "language": "bs",
+ "coverage": "73 acts, 73 dated versions from 2010-10-02 to 2026-07-18; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2010-10-02",
+ "record_to": "2026-11-10",
+ "checked_on": "2026-11-10",
+ "record_note": "Publisher: Skupština Tuzlanskog kantona (skupstinatk.gov.ba).",
+ "in_force_trailer": "In-force"
+}
